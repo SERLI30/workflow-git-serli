@@ -1,1 +1,3 @@
-"Nama: Serli Nim: D0223024" 
+NAMA    : SERLI
+NIM     : D0223024
+PRODI   : INFORMATIKA
